@@ -203,6 +203,33 @@
   @keyframes haflash{0%{box-shadow:0 0 0 4px var(--xp-accent);}100%{box-shadow:0 10px 30px rgba(0,0,0,.06);}}
   @media (max-width:860px){.hero-inner{grid-template-columns:1fr;gap:28px;}}
 
+
+  /* Hero – featured Quality Coach card */
+  .hero-app.ha-feat{position:relative;flex-direction:column;align-items:stretch;gap:12px;padding:16px;overflow:hidden;
+    background:linear-gradient(150deg,rgba(23,160,106,.32),rgba(20,22,26,.7) 55%);border-color:rgba(43,211,143,.55);
+    animation:haglow 2.8s ease-in-out infinite;}
+  @keyframes haglow{0%,100%{box-shadow:0 0 0 0 rgba(43,211,143,.0),0 12px 30px rgba(0,0,0,.35);}50%{box-shadow:0 0 0 5px rgba(43,211,143,.18),0 12px 30px rgba(0,0,0,.35);}}
+  .ha-feat .ha-top{display:flex;align-items:center;gap:14px;}
+  .ha-feat .ha-badge{position:absolute;top:12px;right:12px;font-size:.62rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;
+    background:#2bd38f;color:#06281b;padding:4px 8px;border-radius:999px;}
+  .ha-feat .ha-body{display:flex;gap:14px;align-items:center;}
+  .ha-feat .ha-shot{width:74px;height:132px;flex:0 0 74px;border-radius:12px;object-fit:cover;object-position:top;border:2px solid #0c0d10;box-shadow:0 8px 20px rgba(0,0,0,.45);}
+  .ha-feat ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:7px;}
+  .ha-feat li{font-size:.84rem;line-height:1.35;color:#e8ebef;display:flex;gap:8px;align-items:flex-start;}
+  .ha-feat li::before{content:"✓";color:#2bd38f;font-weight:800;}
+  .ha-feat .ha-go span{color:#2bd38f;font-size:.88rem;}
+  .ha-feat .ha-go{display:flex;justify-content:space-between;align-items:center;font-size:.85rem;font-weight:700;color:#2bd38f;border-top:1px solid rgba(255,255,255,.12);padding-top:10px;}
+  .hero-inner{grid-template-columns:1fr 360px;}
+  @media (max-width:860px){.hero-inner{grid-template-columns:1fr;}}
+
+  .hero-app.ha-feat.ha-vh{background:linear-gradient(150deg,rgba(30,111,217,.38),rgba(20,22,26,.7) 55%);border-color:rgba(74,149,255,.6);animation-name:haglowb;animation-delay:1.4s;}
+  @keyframes haglowb{0%,100%{box-shadow:0 0 0 0 rgba(74,149,255,0),0 12px 30px rgba(0,0,0,.35);}50%{box-shadow:0 0 0 5px rgba(74,149,255,.2),0 12px 30px rgba(0,0,0,.35);}}
+  .ha-vh .ha-badge{background:#4a95ff;color:#04172f;}
+  .ha-vh li::before{color:#4a95ff;}
+  .ha-vh .ha-go span{color:#4a95ff;}
+  .hero-apps{gap:14px;}
+  .ha-feat .ha-shot{height:118px;}
+
   /* Sobre mi */
   #sobre-mi{background:var(--bg-alt);}
   .sobre-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:start;}
@@ -526,8 +553,20 @@
     </div>
     <div class="hero-apps">
       <span class="ha-label" data-i18n="hero_apps_label">Mis apps</span>
-      <a class="hero-app" href="#app-qc" style="--ha:#2bd38f"><img src="img/xp/logo-qc.png" alt="Quality Coach"><div><b>Quality Coach</b><span data-i18n="hero_app_qc">Analiza tu técnica, plan de entreno y comidas</span></div><i class="ha-arrow">↓</i></a>
-      <a class="hero-app" href="#app-vh" style="--ha:#4a95ff"><img src="img/xp/logo-vh.png" alt="ViaHub"><div><b>ViaHub</b><span data-i18n="hero_app_vh">Planifica tus viajes con IA</span></div><i class="ha-arrow">↓</i></a>
+      <a class="hero-app ha-feat" href="#app-qc" style="--ha:#2bd38f">
+        <span class="ha-badge" data-i18n="hero_qc_badge">Nueva app</span>
+        <div class="ha-top"><img src="img/xp/logo-qc.png" alt="Quality Coach"><div><b>Quality Coach</b><span data-i18n="hero_app_qc">Tu entrenador de bolsillo con IA</span></div></div>
+        <div class="ha-body"><img class="ha-shot" src="img/xp/qc-pullup.jpg" alt="Quality Coach – análisis de técnica">
+          <ul><li data-i18n="hero_qc_f1">Graba tu serie: nota de técnica 0–100 % con ángulos</li><li data-i18n="hero_qc_f2">Plan de calistenia y fuerza a tu medida</li><li data-i18n="hero_qc_f3">Menú semanal con IA y macros desde una foto</li></ul></div>
+        <span class="ha-go"><span data-i18n="hero_qc_go">Descubre cómo funciona</span><i class="ha-arrow">↓</i></span>
+      </a>
+      <a class="hero-app ha-feat ha-vh" href="#app-vh" style="--ha:#4a95ff">
+        <span class="ha-badge" data-i18n="hero_vh_badge">Viajes con IA</span>
+        <div class="ha-top"><img src="img/xp/logo-vh.png" alt="ViaHub"><div><b>ViaHub</b><span data-i18n="hero_app_vh">Tu viaje entero en una sola app</span></div></div>
+        <div class="ha-body"><img class="ha-shot" src="img/xp/vh-route-planned.jpg" alt="ViaHub – mapa de ruta">
+          <ul><li data-i18n="hero_vh_f1">Itinerario día a día y coste estimado con IA</li><li data-i18n="hero_vh_f2">Reservas y gastos compartidos en un solo lugar</li><li data-i18n="hero_vh_f3">Mapa de ruta y estadísticas de tus viajes</li></ul></div>
+        <span class="ha-go"><span data-i18n="hero_vh_go">Descubre cómo funciona</span><i class="ha-arrow">↓</i></span>
+      </a>
     </div>
   </div>
 </section>
@@ -997,7 +1036,7 @@ const I18N = {
     nav_sobre: 'Sobre mí',
     nav_reservar: 'Reservar cita',
     hero_eyebrow: 'Entrenador personal',
-    hero_apps_label: 'Mis apps', hero_app_qc: 'Analiza tu técnica, plan de entreno y comidas', hero_app_vh: 'Planifica tus viajes con IA',
+    hero_apps_label: 'Mis apps', hero_app_qc: 'Tu entrenador de bolsillo con IA', hero_qc_badge: 'Nueva app', hero_qc_f1: 'Graba tu serie: nota de técnica 0–100 % con ángulos', hero_qc_f2: 'Plan de calistenia y fuerza a tu medida', hero_qc_f3: 'Menú semanal con IA y macros desde una foto', hero_qc_go: 'Descubre cómo funciona', hero_app_vh: 'Tu viaje entero en una sola app', hero_vh_badge: 'Viajes con IA', hero_vh_f1: 'Itinerario día a día y coste estimado con IA', hero_vh_f2: 'Reservas y gastos compartidos en un solo lugar', hero_vh_f3: 'Mapa de ruta y estadísticas de tus viajes', hero_vh_go: 'Descubre cómo funciona',
     hero_p: 'Entrenamiento funcional y calistenia para transformar tus hábitos y empezar un estilo de vida más saludable y activo.',
     sobre_eyebrow: 'Quién soy',
     sobre_p1: 'Soy Akos. Hace más de un año me mudé de Budapest a Madrid, y me alegró comprobar que aquí, en los parques, también se practica mucho la calistenia. Por suerte hoy existe la posibilidad de aprender los fundamentos de forma segura junto a un profesional, y no solo a partir de vídeos de influencers, «a ciegas». En Hungría llevo ya varios años practicando calistenia, combinada con el entrenamiento clásico de empuje, tracción y pierna.',
@@ -1106,7 +1145,7 @@ const I18N = {
     nav_sobre: 'About me',
     nav_reservar: 'Book a session',
     hero_eyebrow: 'Personal trainer',
-    hero_apps_label: 'My apps', hero_app_qc: 'Form analysis, training & meal plans', hero_app_vh: 'Plan your trips with AI',
+    hero_apps_label: 'My apps', hero_app_qc: 'Your AI coach in your pocket', hero_qc_badge: 'New app', hero_qc_f1: 'Film your set: 0–100 % form score with joint angles', hero_qc_f2: 'Calisthenics & strength plan made for you', hero_qc_f3: 'AI weekly menu and macros from a photo', hero_qc_go: 'See how it works', hero_app_vh: 'Your whole trip in one app', hero_vh_badge: 'AI travel', hero_vh_f1: 'Day-by-day itinerary and cost estimate with AI', hero_vh_f2: 'Bookings and shared expenses in one place', hero_vh_f3: 'Route map and travel statistics', hero_vh_go: 'See how it works',
     hero_p: 'Functional training and calisthenics to transform your habits and start a healthier, more active lifestyle.',
     sobre_eyebrow: 'Who I am',
     sobre_p1: "I'm Akos. More than a year ago I moved from Budapest to Madrid, and I was glad to find that calisthenics is also practiced a lot here, in the parks. Fortunately, these days there's a way to learn the basics safely alongside a professional, instead of just picking it up blindly from influencer videos. Back in Hungary, I've already been practicing calisthenics for several years, combined with classic push, pull and leg training.",
