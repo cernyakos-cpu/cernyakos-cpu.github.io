@@ -30,3 +30,6 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-s
 footer a{color:inherit}
 .qc-band{background:#eafaf2;border-bottom:1px solid #c5efd9;padding:16px 0}.qc-band .wrap{display:flex;align-items:center;gap:16px;flex-wrap:wrap;max-width:860px}.qc-band img{width:52px;height:52px;border-radius:12px}.qc-band div{flex:1;min-width:200px}.qc-band b{display:block}.qc-band span{color:var(--muted);font-size:.93rem}.qc-band .btn{background:#17a06a}.qc-band .btn:hover{background:#11804f}
 @media(max-width:700px){.top nav a.hide-m{display:none}.photos{grid-template-columns:repeat(2,1fr)}}
+
+.logo,.btn{white-space:nowrap}/*m*/
+@media(max-width:480px){.logo{font-size:.85rem;letter-spacing:.04em}.logo img{width:24px;height:24px;margin-right:5px}.top nav{gap:8px}.langs{margin-right:2px}.langs a{font-size:1.1rem;padding:2px}.btn.small{padding:8px 12px;font-size:.8rem}}
