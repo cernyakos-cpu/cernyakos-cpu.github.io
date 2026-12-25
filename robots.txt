@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://cernyakos-cpu.github.io/sitemap.xml
+Sitemap: https://cernyakos-cpu.github.io/qualitycoach/sitemap.xml
+Sitemap: https://cernyakos-cpu.github.io/diseno-web-madrid/sitemap.xml

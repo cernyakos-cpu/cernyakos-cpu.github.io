@@ -3,10 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title id="pageTitle">Akos Fitness | Entrenador Personal en Madrid – Calistenia y Funcional</title>
-<meta id="metaDescription" name="description" content="Entrenador personal en Madrid especializado en calistenia y entrenamiento funcional híbrido. Planes personalizados desde 20€/sesión. Reserva tu cita online.">
+<title id="pageTitle">Entrenador personal en Madrid desde 20 € | Calistenia – Akos Fitness</title>
+<meta id="metaDescription" name="description" content="Entrenador personal de calistenia y entrenamiento funcional en Madrid (Chamberí, Cuatro Caminos, Tetuán). Sesiones de 60 min desde 20 €. Reserva online en 1 minuto.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://cernyakos-cpu.github.io/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
 <!-- Google Search Console – verificación -->
 <meta name="google-site-verification" content="NGI1S84fXD7_gjs3uu9qt4SDMaoflJI5fdlHyRV3lII" />
@@ -16,32 +20,62 @@
 <meta property="og:url" content="https://cernyakos-cpu.github.io/">
 <meta property="og:site_name" content="Akos Fitness">
 <meta property="og:locale" content="es_ES">
-<meta id="ogTitle" property="og:title" content="Akos Fitness | Entrenador Personal en Madrid – Calistenia y Funcional">
-<meta id="ogDescription" property="og:description" content="Entrenador personal en Madrid especializado en calistenia y entrenamiento funcional híbrido. Planes personalizados desde 20€/sesión. Reserva tu cita online.">
+<meta id="ogTitle" property="og:title" content="Entrenador personal en Madrid desde 20 € | Calistenia – Akos Fitness">
+<meta id="ogDescription" property="og:description" content="Entrenador personal de calistenia y entrenamiento funcional en Madrid (Chamberí, Cuatro Caminos, Tetuán). Sesiones de 60 min desde 20 €. Reserva online en 1 minuto.">
 <meta property="og:image" content="https://cernyakos-cpu.github.io/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta id="twitterTitle" name="twitter:title" content="Akos Fitness | Entrenador Personal en Madrid – Calistenia y Funcional">
-<meta id="twitterDescription" name="twitter:description" content="Entrenador personal en Madrid especializado en calistenia y entrenamiento funcional híbrido. Planes personalizados desde 20€/sesión. Reserva tu cita online.">
+<meta id="twitterTitle" name="twitter:title" content="Entrenador personal en Madrid desde 20 € | Calistenia – Akos Fitness">
+<meta id="twitterDescription" name="twitter:description" content="Entrenador personal de calistenia y entrenamiento funcional en Madrid (Chamberí, Cuatro Caminos, Tetuán). Sesiones de 60 min desde 20 €. Reserva online en 1 minuto.">
 <meta property="twitter:image" content="https://cernyakos-cpu.github.io/og-image.jpg">
 
 <!-- Datos estructurados (Google) -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Akos Fitness",
-  "description": "Entrenador personal en Madrid especializado en calistenia y entrenamiento funcional híbrido.",
-  "url": "https://cernyakos-cpu.github.io/",
-  "image": "https://cernyakos-cpu.github.io/og-image.jpg",
-  "areaServed": { "@type": "City", "name": "Madrid" },
-  "address": { "@type": "PostalAddress", "addressLocality": "Madrid", "addressCountry": "ES" },
-  "email": "cerny.akos@gmail.com",
-  "sameAs": ["https://www.instagram.com/akosfitness.madrid/"],
-  "priceRange": "€€"
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://cernyakos-cpu.github.io/#website",
+      "name": "Akos Fitness",
+      "alternateName": "Akos Fitness Madrid",
+      "url": "https://cernyakos-cpu.github.io/",
+      "inLanguage": ["es", "en"]
+    },
+    {
+      "@type": ["LocalBusiness", "HealthAndBeautyBusiness"],
+      "@id": "https://cernyakos-cpu.github.io/#business",
+      "name": "Akos Fitness",
+      "description": "Entrenador personal en Madrid especializado en calistenia y entrenamiento funcional híbrido. Sesiones en español e inglés.",
+      "url": "https://cernyakos-cpu.github.io/",
+      "image": "https://cernyakos-cpu.github.io/og-image.jpg",
+      "logo": "https://cernyakos-cpu.github.io/favicon-192.png",
+      "areaServed": [
+        { "@type": "City", "name": "Madrid" },
+        { "@type": "Place", "name": "Chamberí, Madrid" },
+        { "@type": "Place", "name": "Cuatro Caminos, Madrid" },
+        { "@type": "Place", "name": "Tetuán, Madrid" }
+      ],
+      "address": { "@type": "PostalAddress", "addressLocality": "Madrid", "postalCode": "28003", "addressRegion": "Madrid", "addressCountry": "ES" },
+      "email": "cerny.akos@gmail.com",
+      "knowsLanguage": ["es", "en", "hu"],
+      "sameAs": ["https://www.instagram.com/akosfitness.madrid/"],
+      "priceRange": "20 € – 30 € por sesión",
+      "founder": { "@type": "Person", "name": "Akos Cerny", "jobTitle": "Entrenador personal" },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Planes de entrenamiento personal",
+        "itemListElement": [
+          { "@type": "Offer", "name": "Plan Básico – 1 sesión de 60 min", "price": "30", "priceCurrency": "EUR" },
+          { "@type": "Offer", "name": "Plan Avanzado – 8 sesiones", "price": "200", "priceCurrency": "EUR" },
+          { "@type": "Offer", "name": "Plan Experto – 24 sesiones", "price": "480", "priceCurrency": "EUR" }
+        ]
+      }
+    }
+  ]
 }
 </script>
 
@@ -170,7 +204,7 @@
   }
   .hero-inner .eyebrow{color:var(--accent);}
   .hero-inner h1{
-    font-size:clamp(2.4rem,6vw,4.2rem);
+    font-size:clamp(1.9rem,4.4vw,3.2rem);
     text-transform:uppercase;
     letter-spacing:.01em;
     color:#f5f4f2;
@@ -312,6 +346,9 @@
 
 /* ===== Cross-promo: my other products (same block on all three sites) ===== */
 .xp-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;}
+.xp-grid.xp-single{grid-template-columns:1fr;max-width:760px;}
+.more-projects{margin-top:28px;font-size:.88rem;color:var(--muted);}
+.more-projects a{color:inherit;}
 .xp-card{background:#fff;border:1px solid rgba(0,0,0,.09);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:18px;box-shadow:0 10px 30px rgba(0,0,0,.06);color:#1d2027;text-align:left;}
 .xp-head{display:flex;gap:16px;align-items:flex-start;}
 .xp-head img{width:68px;height:68px;flex:0 0 68px;border-radius:16px;box-shadow:0 6px 14px rgba(0,0,0,.18);}
@@ -511,6 +548,8 @@
     .cf-stage{height:480px;}
     .cf-item{width:280px;height:390px;margin:-195px 0 0 -140px;}
   }
+  .footer-links{margin-bottom:10px;font-size:.9rem;line-height:1.9;}
+  .footer-links a{color:inherit;}
 </style>
 </head>
 <body>
@@ -543,8 +582,8 @@
 <section id="inicio">
   <div class="hero-inner">
     <div>
-    <span class="eyebrow" data-i18n="hero_eyebrow">Entrenador personal</span>
-    <h1>Akos Cerny</h1>
+    <span class="eyebrow" data-i18n="hero_eyebrow">Akos Cerny · Entrenador personal</span>
+    <h1 data-i18n="hero_h1">Entrenador personal en Madrid: calistenia y funcional</h1>
     <p data-i18n="hero_p">Entrenamiento funcional y calistenia para transformar tus hábitos y empezar un estilo de vida más saludable y activo.</p>
     <div class="hero-cta">
       <a href="#reservar" class="btn" data-i18n="nav_reservar">Reservar cita</a>
@@ -552,20 +591,13 @@
     </div>
     </div>
     <div class="hero-apps">
-      <span class="ha-label" data-i18n="hero_apps_label">Mis apps</span>
+      <span class="ha-label" data-i18n="hero_apps_label">Mi app</span>
       <a class="hero-app ha-feat" href="#app-qc" style="--ha:#2bd38f">
         <span class="ha-badge" data-i18n="hero_qc_badge">Nueva app</span>
         <div class="ha-top"><img src="img/xp/logo-qc.png" alt="Quality Coach"><div><b>Quality Coach</b><span data-i18n="hero_app_qc">Tu entrenador de bolsillo con IA</span></div></div>
         <div class="ha-body"><img class="ha-shot" src="img/xp/qc-pullup.jpg" alt="Quality Coach – análisis de técnica">
           <ul><li data-i18n="hero_qc_f1">Graba tu serie: nota de técnica 0–100 % con ángulos</li><li data-i18n="hero_qc_f2">Plan de calistenia y fuerza a tu medida</li><li data-i18n="hero_qc_f3">Menú semanal con IA y macros desde una foto</li></ul></div>
         <span class="ha-go"><span data-i18n="hero_qc_go">Descubre cómo funciona</span><i class="ha-arrow">↓</i></span>
-      </a>
-      <a class="hero-app ha-feat ha-vh" href="#app-vh" style="--ha:#4a95ff">
-        <span class="ha-badge" data-i18n="hero_vh_badge">Viajes con IA</span>
-        <div class="ha-top"><img src="img/xp/logo-vh.png" alt="ViaHub"><div><b>ViaHub</b><span data-i18n="hero_app_vh">Tu viaje entero en una sola app</span></div></div>
-        <div class="ha-body"><img class="ha-shot" src="img/xp/vh-route-planned.jpg" alt="ViaHub – mapa de ruta">
-          <ul><li data-i18n="hero_vh_f1">Itinerario día a día y coste estimado con IA</li><li data-i18n="hero_vh_f2">Reservas y gastos compartidos en un solo lugar</li><li data-i18n="hero_vh_f3">Mapa de ruta y estadísticas de tus viajes</li></ul></div>
-        <span class="ha-go"><span data-i18n="hero_vh_go">Descubre cómo funciona</span><i class="ha-arrow">↓</i></span>
       </a>
     </div>
   </div>
@@ -610,14 +642,14 @@
     <div class="coverflow">
       <button class="cf-nav" id="cfPrev" type="button" aria-label="Anterior">‹</button>
       <div class="cf-stage" id="cfStage">
-        <div class="cf-item" data-index="0"><img src="img/entreno-1.jpg" alt="Front lever en paralelas"></div>
-        <div class="cf-item" data-index="1"><img src="img/front-lever-1.jpg" alt="Front lever en paralelas"></div>
-        <div class="cf-item" data-index="2"><img src="img/front-lever-2.jpg" alt="Pino (handstand)"></div>
-        <div class="cf-item" data-index="3"><img src="img/pino-handstand.jpg" alt="Sentadilla frontal con barra"></div>
-        <div class="cf-item" data-index="4"><img src="img/sentadilla-frontal.jpg" alt="Dominadas"></div>
-        <div class="cf-item" data-index="5"><img src="img/dominadas.jpg" alt="Curl de bíceps con mancuernas"></div>
-        <div class="cf-item" data-index="6"><img src="img/curl-biceps.jpg" alt="Estiramiento de piernas"></div>
-        <div class="cf-item" data-index="7"><img src="img/estiramiento.jpg" alt="Estiramiento de espalda"></div>
+        <div class="cf-item" data-index="0"><img src="img/entreno-1.jpg" alt="Entrenamiento de calistenia al aire libre en Madrid" loading="lazy"></div>
+        <div class="cf-item" data-index="1"><img src="img/front-lever-1.jpg" alt="Front lever en paralelas – entrenador de calistenia en Madrid" loading="lazy"></div>
+        <div class="cf-item" data-index="2"><img src="img/front-lever-2.jpg" alt="Front lever con agarre en barra" loading="lazy"></div>
+        <div class="cf-item" data-index="3"><img src="img/pino-handstand.jpg" alt="Pino (handstand) – clases de calistenia en Madrid" loading="lazy"></div>
+        <div class="cf-item" data-index="4"><img src="img/sentadilla-frontal.jpg" alt="Sentadilla frontal con barra – entrenamiento funcional" loading="lazy"></div>
+        <div class="cf-item" data-index="5"><img src="img/dominadas.jpg" alt="Dominadas – aprender dominadas con entrenador personal" loading="lazy"></div>
+        <div class="cf-item" data-index="6"><img src="img/curl-biceps.jpg" alt="Curl de bíceps con mancuernas" loading="lazy"></div>
+        <div class="cf-item" data-index="7"><img src="img/estiramiento.jpg" alt="Estiramiento y movilidad tras el entrenamiento" loading="lazy"></div>
       </div>
       <button class="cf-nav" id="cfNext" type="button" aria-label="Siguiente">›</button>
     </div>
@@ -679,23 +711,20 @@
 
 <section id="apps">
   <div class="container">
-    <span class="eyebrow" data-i18n="apps_eyebrow">Mis apps</span>
-    <h2 class="section-title" data-i18n="apps_title">Entrena, come y viaja con mis apps</h2>
-    <p style="max-width:640px;margin-bottom:36px;" data-i18n="apps_intro">Además de las sesiones en persona, he creado dos apps para iPhone: una para corregir tu técnica y planificar tus entrenos y tu alimentación, y otra para organizar tus viajes sin perder el ritmo.</p>
-    <div class="xp-grid">
+    <span class="eyebrow" data-i18n="apps_eyebrow">Mi app</span>
+    <h2 class="section-title" data-i18n="apps_title">Entrena y come mejor con mi app Quality Coach</h2>
+    <p style="max-width:640px;margin-bottom:36px;" data-i18n="apps_intro">Además de las sesiones en persona, he creado una app para iPhone que corrige tu técnica desde un vídeo y planifica tus entrenos y tu alimentación.</p>
+    <div class="xp-grid xp-single">
 <div class="xp-card" id="app-qc" style="--xp-accent:#17a06a">
   <div class="xp-head"><img src="img/xp/logo-qc.png" alt="Quality Coach logo" width="68" height="68" loading="lazy">
     <div><span class="xp-tag" data-i18n="apps_qc_tag">Fitness app · iPhone</span><h3>Quality Coach</h3><p data-i18n="apps_qc_p">Film your set and get a 0–100 % form score with joint angles, a personal calisthenics & strength plan, an AI 7-day meal plan and a macro tracker that reads a photo of your plate.</p>
     <a class="xp-btn" href="https://cernyakos-cpu.github.io/qualitycoach/" data-i18n="apps_qc_more">Discover Quality Coach →</a></div></div>
   <div class="xp-shots"><figure><img src="img/xp/qc-pullup.jpg" alt="Quality Coach – Form analysis" loading="lazy"><figcaption data-i18n="xp_qc_c0">Form analysis</figcaption></figure><figure><img src="img/xp/qc-workout.jpg" alt="Quality Coach – Training plan" loading="lazy"><figcaption data-i18n="xp_qc_c1">Training plan</figcaption></figure><figure><img src="img/xp/qc-progress.jpg" alt="Quality Coach – Progress" loading="lazy"><figcaption data-i18n="xp_qc_c2">Progress</figcaption></figure></div>
 </div>
-<div class="xp-card" id="app-vh" style="--xp-accent:#1e6fd9">
-  <div class="xp-head"><img src="img/xp/logo-vh.png" alt="ViaHub logo" width="68" height="68" loading="lazy">
-    <div><span class="xp-tag" data-i18n="apps_vh_tag">Travel app · iPhone, iPad, Mac</span><h3>ViaHub</h3><p data-i18n="apps_vh_p">AI trip planner: day-by-day itinerary, cost estimate, all bookings in one place, route map, shared expenses and travel statistics.</p>
-    <a class="xp-btn" href="https://viahubapp.com/" data-i18n="apps_vh_more">Discover ViaHub →</a></div></div>
-  <div class="xp-shots"><figure><img src="img/xp/vh-plan-start.jpg" alt="ViaHub – AI trip planner" loading="lazy"><figcaption data-i18n="xp_vh_c0">AI trip planner</figcaption></figure><figure><img src="img/xp/vh-route-planned.jpg" alt="ViaHub – Route map" loading="lazy"><figcaption data-i18n="xp_vh_c1">Route map</figcaption></figure><figure><img src="img/xp/vh-stats.jpg" alt="ViaHub – Travel stats" loading="lazy"><figcaption data-i18n="xp_vh_c2">Travel stats</figcaption></figure></div>
-</div>
+
     </div>
+    <p class="more-projects">Otros proyectos míos: <a href="https://viahubapp.com/">ViaHub, planificador de viajes</a> · <a href="https://cernyakos-cpu.github.io/diseno-web-madrid/">diseño web en Madrid</a></p>
+
   </div>
 </section>
 
@@ -735,7 +764,8 @@
 
 <footer>
   <button class="btn secondary" id="backToTopBtn" data-i18n="back_to_top" style="margin-bottom:18px;">Volver arriba</button>
-  <div class="footer-apps"><span data-i18n="footer_apps">Mis apps:</span> <a href="https://cernyakos-cpu.github.io/qualitycoach/">Quality Coach</a> · <a href="https://viahubapp.com/">ViaHub</a></div>
+  <nav class="footer-links" aria-label="Más páginas"><a href="/calistenia-madrid.html">Clases de calistenia en Madrid</a> · <a href="/entrenador-personal-chamberi.html">Entrenador personal en Chamberí y Cuatro Caminos</a> · <a href="/precios-entrenador-personal-madrid.html">Precios</a> · <a href="/personal-trainer-madrid-english.html">English-speaking trainer</a> · <a href="/blog/mi-historia-calistenia-entrenamiento-hibrido.html">Blog</a></nav>
+  <div class="footer-apps"><span data-i18n="footer_apps">Mis proyectos:</span> <a href="https://cernyakos-cpu.github.io/qualitycoach/">Quality Coach</a> · <a href="https://viahubapp.com/">ViaHub</a> · <a href="https://cernyakos-cpu.github.io/diseno-web-madrid/">Diseño web en Madrid</a></div>
   <div>© <span id="year"></span> Akos Fitness — <span data-i18n="footer_rights">Todos los derechos reservados.</span></div>
 </footer>
 
@@ -828,19 +858,19 @@
   <div class="container" style="max-width:680px;">
     <button class="btn secondary" id="blogBackBtn" type="button" style="margin-bottom:24px;" data-i18n="blog_back">‹ Volver</button>
     <div class="blog-date" id="blogPostDate"></div>
-    <h1 class="section-title" id="blogPostTitle" style="margin-bottom:22px;"></h1>
+    <h2 class="section-title" id="blogPostTitle" style="margin-bottom:22px;"></h2>
     <div class="blog-post-body" id="blogPostBody"></div>
     <p style="margin-top:8px;">
       <a href="#reservar" id="blogPostCtaLink" data-i18n="blog_cta" style="color:var(--accent);font-weight:700;text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:4px;">¿Quieres ayuda para montar tu plan de entrenamiento? Aquí puedes reservar una sesión →</a>
     </p>
-    <div class="xp-mini"><h3 data-i18n="xp_more_title">También te puede interesar</h3><div class="xp-mini-grid"><a href="https://cernyakos-cpu.github.io/qualitycoach/"><img src="img/xp/photo-coach-analysis.jpg" alt="Form check from video" loading="lazy"><span><small>Quality Coach</small>Form check from video</span></a><a href="https://cernyakos-cpu.github.io/qualitycoach/#fuel"><img src="img/xp/photo-food-cooking.jpg" alt="AI meal plan & macros" loading="lazy"><span><small>Quality Coach</small>AI meal plan & macros</span></a><a href="https://viahubapp.com/"><img src="img/xp/vh-route-planned.jpg" alt="AI trip planner" loading="lazy"><span><small>ViaHub</small>AI trip planner</span></a></div></div>
+    <div class="xp-mini"><h3 data-i18n="xp_more_title">También te puede interesar</h3><div class="xp-mini-grid"><a href="https://cernyakos-cpu.github.io/qualitycoach/"><img src="img/xp/photo-coach-analysis.jpg" alt="Form check from video" loading="lazy"><span><small>Quality Coach</small>Form check from video</span></a><a href="https://cernyakos-cpu.github.io/qualitycoach/#fuel"><img src="img/xp/photo-food-cooking.jpg" alt="AI meal plan & macros" loading="lazy"><span><small>Quality Coach</small>AI meal plan & macros</span></a></div></div>
   </div>
 </div>
 
 <!-- ===================== PANEL PRIVADO DE AKOS (solo visible en .../#admin) ===================== -->
 <div id="adminApp" hidden style="min-height:100vh;padding:100px 20px 60px;">
   <div class="container" style="max-width:760px;">
-    <h1 style="margin-bottom:6px;">Panel de Akos</h1>
+    <h2 style="margin-bottom:6px;">Panel de Akos</h2>
     <p style="margin-bottom:28px;">Bloquea aquí los días u horas en los que no estás disponible (vacaciones, citas, etc.). Los bloqueos se aplican automáticamente en el calendario público.</p>
 
     <div id="adminLogin" class="cal-card" style="max-width:420px;">
@@ -1021,22 +1051,23 @@ const I18N = {
     xp_vh_c0: 'Planificador IA', xp_vh_c1: 'Mapa de ruta', xp_vh_c2: 'Estadísticas',
     xp_more_title: 'También te puede interesar',
     nav_apps: 'Apps',
-    apps_eyebrow: 'Mis apps',
-    apps_title: 'Entrena, come y viaja con mis apps',
-    apps_intro: 'Además de las sesiones en persona, he creado dos apps para iPhone: una para corregir tu técnica y planificar tus entrenos y tu alimentación, y otra para organizar tus viajes sin perder el ritmo.',
+    apps_eyebrow: 'Mi app',
+    apps_title: 'Entrena y come mejor con mi app Quality Coach',
+    apps_intro: 'Además de las sesiones en persona, he creado una app para iPhone que corrige tu técnica desde un vídeo y planifica tus entrenos y tu alimentación.',
     apps_qc_tag: 'Entrenamiento y nutrición',
     apps_qc_p: 'Graba tu serie y la app analiza tu técnica (0–100 %), te crea un plan de calistenia y fuerza a tu medida, un plan de comidas de 7 días y un contador de macros – incluso con una foto de tu plato.',
     apps_qc_more: 'Descubre Quality Coach →',
     apps_vh_tag: 'Viajes',
     apps_vh_p: 'Planificador de viajes con IA: itinerario día a día, coste estimado, reservas en un solo lugar y gastos compartidos con tus compañeros de viaje. Ideal para no perder tus rutinas también de viaje.',
     apps_vh_more: 'Descubre ViaHub →',
-    footer_apps: 'Mis apps:',
-    meta_title: 'Akos Fitness | Entrenador Personal en Madrid – Calistenia y Funcional',
-    meta_description: 'Entrenador personal en Madrid especializado en calistenia y entrenamiento funcional híbrido. Planes personalizados desde 20€/sesión. Reserva tu cita online.',
+    footer_apps: 'Mis proyectos:',
+    meta_title: 'Entrenador personal en Madrid desde 20 € | Calistenia – Akos Fitness',
+    meta_description: 'Entrenador personal de calistenia y entrenamiento funcional en Madrid (Chamberí, Cuatro Caminos, Tetuán). Sesiones de 60 min desde 20 €. Reserva online en 1 minuto.',
     nav_sobre: 'Sobre mí',
     nav_reservar: 'Reservar cita',
-    hero_eyebrow: 'Entrenador personal',
-    hero_apps_label: 'Mis apps', hero_app_qc: 'Tu entrenador de bolsillo con IA', hero_qc_badge: 'Nueva app', hero_qc_f1: 'Graba tu serie: nota de técnica 0–100 % con ángulos', hero_qc_f2: 'Plan de calistenia y fuerza a tu medida', hero_qc_f3: 'Menú semanal con IA y macros desde una foto', hero_qc_go: 'Descubre cómo funciona', hero_app_vh: 'Tu viaje entero en una sola app', hero_vh_badge: 'Viajes con IA', hero_vh_f1: 'Itinerario día a día y coste estimado con IA', hero_vh_f2: 'Reservas y gastos compartidos en un solo lugar', hero_vh_f3: 'Mapa de ruta y estadísticas de tus viajes', hero_vh_go: 'Descubre cómo funciona',
+    hero_eyebrow: 'Akos Cerny · Entrenador personal',
+    hero_h1: 'Entrenador personal en Madrid: calistenia y funcional',
+    hero_apps_label: 'Mi app', hero_app_qc: 'Tu entrenador de bolsillo con IA', hero_qc_badge: 'Nueva app', hero_qc_f1: 'Graba tu serie: nota de técnica 0–100 % con ángulos', hero_qc_f2: 'Plan de calistenia y fuerza a tu medida', hero_qc_f3: 'Menú semanal con IA y macros desde una foto', hero_qc_go: 'Descubre cómo funciona', hero_app_vh: 'Tu viaje entero en una sola app', hero_vh_badge: 'Viajes con IA', hero_vh_f1: 'Itinerario día a día y coste estimado con IA', hero_vh_f2: 'Reservas y gastos compartidos en un solo lugar', hero_vh_f3: 'Mapa de ruta y estadísticas de tus viajes', hero_vh_go: 'Descubre cómo funciona',
     hero_p: 'Entrenamiento funcional y calistenia para transformar tus hábitos y empezar un estilo de vida más saludable y activo.',
     sobre_eyebrow: 'Quién soy',
     sobre_p1: 'Soy Akos. Hace más de un año me mudé de Budapest a Madrid, y me alegró comprobar que aquí, en los parques, también se practica mucho la calistenia. Por suerte hoy existe la posibilidad de aprender los fundamentos de forma segura junto a un profesional, y no solo a partir de vídeos de influencers, «a ciegas». En Hungría llevo ya varios años practicando calistenia, combinada con el entrenamiento clásico de empuje, tracción y pierna.',
@@ -1130,22 +1161,23 @@ const I18N = {
     xp_vh_c0: 'AI trip planner', xp_vh_c1: 'Route map', xp_vh_c2: 'Travel stats',
     xp_more_title: 'You may also like',
     nav_apps: 'Apps',
-    apps_eyebrow: 'My apps',
-    apps_title: 'Train, eat and travel with my apps',
-    apps_intro: 'Besides in-person sessions, I built two iPhone apps: one that checks your technique and plans your workouts and your meals, and one that organises your trips so you keep your routine on the road.',
+    apps_eyebrow: 'My app',
+    apps_title: 'Train and eat better with my app Quality Coach',
+    apps_intro: 'Besides in-person sessions, I built an iPhone app that checks your technique from a video and plans your workouts and your meals.',
     apps_qc_tag: 'Training & nutrition',
     apps_qc_p: 'Film your set and the app scores your form (0–100 %), builds a calisthenics and strength plan for you, a 7-day meal plan and a macro tracker – even from a photo of your plate.',
     apps_qc_more: 'Discover Quality Coach →',
     apps_vh_tag: 'Travel',
     apps_vh_p: 'AI trip planner: day-by-day itinerary, cost estimate, all bookings in one place and shared expenses with your travel companions. Keep your routine even when you travel.',
     apps_vh_more: 'Discover ViaHub →',
-    footer_apps: 'My apps:',
-    meta_title: 'Akos Fitness | Personal Trainer in Madrid – Calisthenics & Functional Training',
-    meta_description: 'Personal trainer in Madrid specializing in calisthenics and hybrid functional training. Personalized plans from €20/session. Book your session online.',
+    footer_apps: 'My projects:',
+    meta_title: 'English-speaking Personal Trainer in Madrid from €20 | Akos Fitness',
+    meta_description: 'Calisthenics and functional personal training in Madrid (Chamberí, Cuatro Caminos, Tetuán), in English or Spanish. 60-min sessions from €20. Book online in 1 minute.',
     nav_sobre: 'About me',
     nav_reservar: 'Book a session',
-    hero_eyebrow: 'Personal trainer',
-    hero_apps_label: 'My apps', hero_app_qc: 'Your AI coach in your pocket', hero_qc_badge: 'New app', hero_qc_f1: 'Film your set: 0–100 % form score with joint angles', hero_qc_f2: 'Calisthenics & strength plan made for you', hero_qc_f3: 'AI weekly menu and macros from a photo', hero_qc_go: 'See how it works', hero_app_vh: 'Your whole trip in one app', hero_vh_badge: 'AI travel', hero_vh_f1: 'Day-by-day itinerary and cost estimate with AI', hero_vh_f2: 'Bookings and shared expenses in one place', hero_vh_f3: 'Route map and travel statistics', hero_vh_go: 'See how it works',
+    hero_eyebrow: 'Akos Cerny · Personal trainer',
+    hero_h1: 'English-speaking personal trainer in Madrid: calisthenics & functional',
+    hero_apps_label: 'My app', hero_app_qc: 'Your AI coach in your pocket', hero_qc_badge: 'New app', hero_qc_f1: 'Film your set: 0–100 % form score with joint angles', hero_qc_f2: 'Calisthenics & strength plan made for you', hero_qc_f3: 'AI weekly menu and macros from a photo', hero_qc_go: 'See how it works', hero_app_vh: 'Your whole trip in one app', hero_vh_badge: 'AI travel', hero_vh_f1: 'Day-by-day itinerary and cost estimate with AI', hero_vh_f2: 'Bookings and shared expenses in one place', hero_vh_f3: 'Route map and travel statistics', hero_vh_go: 'See how it works',
     hero_p: 'Functional training and calisthenics to transform your habits and start a healthier, more active lifestyle.',
     sobre_eyebrow: 'Who I am',
     sobre_p1: "I'm Akos. More than a year ago I moved from Budapest to Madrid, and I was glad to find that calisthenics is also practiced a lot here, in the parks. Fortunately, these days there's a way to learn the basics safely alongside a professional, instead of just picking it up blindly from influencer videos. Back in Hungary, I've already been practicing calisthenics for several years, combined with classic push, pull and leg training.",
