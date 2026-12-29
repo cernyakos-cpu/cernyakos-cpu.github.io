@@ -562,6 +562,44 @@
   }
   .footer-links{margin-bottom:10px;font-size:.9rem;line-height:1.9;}
   .footer-links a{color:inherit;}
+/* Quality Coach demo: squat analysis + animated form score (Dec 2026) */
+.qcd{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center;background:linear-gradient(150deg,#13232b,#0f2f25);border-radius:16px;padding:26px 30px;}
+.qcd figure{margin:0;}
+.qcd-video{border-radius:30px;padding:7px;background:#0a0f12;box-shadow:0 20px 40px rgba(0,0,0,.45),inset 0 0 0 2px #2a3439;transform:rotate(-3deg);}
+.qcd-video img{border-radius:24px;width:100%;display:block;}
+.qcd-phone{border-radius:30px;padding:7px;background:#0a0f12;box-shadow:0 20px 40px rgba(0,0,0,.45),inset 0 0 0 2px #2a3439;aspect-ratio:300/590;}
+.qcd-screen{background:#f1f0ec;border-radius:24px;height:100%;overflow:hidden;padding:12px 10px;color:#14212a;font-size:11px;line-height:1.35;text-align:left;}
+.qcd-scroll{transition:transform 1.6s cubic-bezier(.45,0,.2,1);}
+.qcd-top{position:relative;display:flex;align-items:center;gap:10px;background:#fff;border-radius:16px;padding:9px;}
+.qcd-ring{width:78px;height:78px;transform:rotate(-90deg);flex:0 0 auto;}
+.qcd-ring circle{fill:none;stroke-width:11;}.qcd-ring .trk{stroke:#e6e8e4;}
+.qcd-ring .val{stroke:#2bd38f;stroke-linecap:round;stroke-dasharray:314.16;stroke-dashoffset:314.16;}
+.qcd-num{position:absolute;left:9px;top:9px;width:78px;height:78px;display:flex;align-items:center;justify-content:center;font-weight:900;color:#14212a;}
+.qcd-num b{font-size:23px;}.qcd-num small{font-size:12px;}
+.qcd-title b{display:block;font-size:17px;font-weight:900;color:#14212a;}.qcd-title span{color:#7a858a;font-size:10px;}
+.qcd-tiles{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:8px;}
+.qcd-tiles .t{background:#e7e8e3;border-radius:11px;padding:7px 9px;}
+.qcd-tiles small{display:block;font-size:8.5px;font-weight:800;letter-spacing:.08em;color:#6c777b;}
+.qcd-tiles b{font-size:13px;font-weight:800;color:#14212a;}
+.qcd-graph{background:#fff;border-radius:13px;padding:8px 10px;margin-top:8px;}
+.qcd-graph .g-head{display:flex;justify-content:space-between;align-items:center;font-size:8.5px;letter-spacing:.05em;color:#14212a;}
+.qcd-graph .g-head span{background:#d9f7e9;color:#13865a;font-weight:800;border-radius:999px;padding:1px 6px;}
+.qcd-graph .g-nums{display:flex;gap:10px;margin:3px 0 1px;font-size:8.5px;color:#7a858a;}
+.qcd-graph .g-nums b{display:block;font-size:16px;color:#14212a;font-weight:900;}.qcd-graph .g-nums .o b{color:#f39a1e;}
+.qcd-graph svg{width:100%;height:62px;display:block;overflow:visible;}
+.qcd-graph .zero{stroke:#c9cec9;stroke-dasharray:4 4;stroke-width:1;}.qcd-graph .deep{stroke:#f5c518;stroke-dasharray:6 4;stroke-width:1.5;}
+#qcd-line{fill:none;stroke:#1f8f5f;stroke-width:2.4;}#qcd-dot{fill:#14212a;stroke:#fff;stroke-width:2;}
+.qcd-notes{margin-top:8px;background:#fff;border-radius:13px;padding:8px 10px;}
+.qcd-notes h4{margin:2px 0 3px;font-size:10px;letter-spacing:.04em;text-transform:uppercase;}
+.qcd-notes h4.ok{color:#13865a;}.qcd-notes h4.fix{color:#e08a12;margin-top:6px;}
+.qcd-notes p{margin:2px 0;color:#2e3a40;font-size:10px;display:flex;gap:6px;}
+.qcd-notes .dot{flex:0 0 auto;width:8px;height:8px;border-radius:50%;margin-top:3px;}.qcd .dot.ok{background:#2bd38f;}.qcd .dot.fix{background:#f5a623;}
+.qcd-phone.armed .qcd-tiles .t,.qcd-phone.armed .qcd-graph,.qcd-phone.armed .qcd-notes h4,.qcd-phone.armed .qcd-notes p{opacity:0;transform:translateY(8px);}
+.qcd-phone.run .qcd-tiles .t,.qcd-phone.run .qcd-graph,.qcd-phone.run .qcd-notes h4,.qcd-phone.run .qcd-notes p{opacity:1;transform:none;transition:opacity .45s ease,transform .45s ease;}
+.qcd>*{min-width:0;}
+@media (max-width:560px){.qcd{padding:16px 12px;gap:10px;}.qcd-screen{padding:8px 6px;}.qcd-ring{width:56px;height:56px}.qcd-num{width:56px;height:56px;left:7px;top:7px}.qcd-num b{font-size:17px}.qcd-screen{font-size:8px}.qcd-title b{font-size:11px}.qcd-title span{font-size:7.5px}.qcd-tiles small,.qcd-graph .g-head,.qcd-graph .g-nums{font-size:6.5px}.qcd-tiles b{font-size:10px}.qcd-tiles .t{padding:5px 6px}.qcd-notes h4{font-size:8px}.qcd-graph .g-nums b{font-size:13px}.qcd-notes p{font-size:8.5px}.qcd-video,.qcd-phone{border-radius:20px;padding:4px}.qcd-video img,.qcd-screen{border-radius:16px}}
+@media (prefers-reduced-motion:reduce){.qcd-screen{overflow-y:auto}}
+
 </style>
 </head>
 <body>
@@ -607,7 +645,7 @@
       <a class="hero-app ha-feat" href="#app-qc" style="--ha:#2bd38f">
         <span class="ha-badge" data-i18n="hero_qc_badge">Nueva app</span>
         <div class="ha-top"><img src="img/xp/logo-qc.png?v=4" alt="Quality Coach"><div><b>Quality Coach</b><span data-i18n="hero_app_qc">Tu entrenador de bolsillo con IA</span></div></div>
-        <div class="ha-body"><img class="ha-shot" src="img/xp/qc-home.jpg?v=6" alt="Quality Coach – pantalla de inicio">
+        <div class="ha-body"><img class="ha-shot" src="img/xp/qc-squat.jpg?v=1" alt="Quality Coach – análisis de sentadilla con ángulos y nota">
           <ul><li data-i18n="hero_qc_f1">Graba tu serie: nota de técnica 0–100 % con ángulos</li><li data-i18n="hero_qc_f2">Plan de calistenia y fuerza a tu medida</li><li data-i18n="hero_qc_f3">Menú semanal con IA y macros desde una foto</li></ul></div>
         <span class="ha-go"><span data-i18n="hero_qc_go">Descubre cómo funciona</span><i class="ha-arrow">↓</i></span>
       </a>
@@ -731,7 +769,36 @@
   <div class="xp-head"><img src="img/xp/logo-qc.png?v=4" alt="Quality Coach logo" width="68" height="68" loading="lazy">
     <div><span class="xp-tag" data-i18n="apps_qc_tag">Fitness app · iPhone</span><h3>Quality Coach</h3><p data-i18n="apps_qc_p">Film your set and get a 0–100 % form score with joint angles, a personal calisthenics & strength plan, an AI 7-day meal plan and a macro tracker that reads a photo of your plate.</p>
     <a class="xp-btn" href="https://cernyakos-cpu.github.io/qualitycoach/" data-i18n="apps_qc_more">Discover Quality Coach →</a></div></div>
-  <div class="xp-shots"><figure><img src="img/xp/qc-pullup.jpg?v=2" alt="Quality Coach – Form analysis" loading="lazy"><figcaption data-i18n="xp_qc_c0">Form analysis</figcaption></figure><figure><img src="img/xp/qc-workout.jpg?v=2" alt="Quality Coach – Training plan" loading="lazy"><figcaption data-i18n="xp_qc_c1">Training plan</figcaption></figure><figure><img src="img/xp/qc-home.jpg?v=6" alt="Quality Coach – Home screen" loading="lazy"><figcaption data-i18n="xp_qc_c2">Home screen</figcaption></figure></div>
+  <div class="qcd" aria-label="Quality Coach – squat analysis and form score">
+    <figure class="qcd-video"><img src="img/xp/qc-squat.jpg?v=1" alt="Quality Coach – squat analysis with skeleton, angles and bar depth in cm" loading="lazy"></figure>
+    <div class="qcd-phone" id="qcd-live"><div class="qcd-screen"><div class="qcd-scroll">
+      <div class="qcd-top">
+        <svg class="qcd-ring" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="50" class="trk"/><circle cx="60" cy="60" r="50" class="val" id="qcd-arc"/></svg>
+        <div class="qcd-num"><b id="qcd-pct">0</b><small>%</small></div>
+        <div class="qcd-title"><b>SQUAT</b><span>Form score</span></div>
+      </div>
+      <div class="qcd-tiles">
+        <div class="t"><small>REPS</small><b>6</b></div>
+        <div class="t"><small>RANGE</small><b>60 cm</b></div>
+        <div class="t"><small>SPEED UP</small><b>0.98 m/s</b></div>
+        <div class="t"><small>SPEED DROP</small><b>−28%</b></div>
+      </div>
+      <div class="qcd-graph">
+        <div class="g-head"><b>BAR DEPTH · FROM THE START</b><span>BOTTOM</span></div>
+        <div class="g-nums"><span><b>−57</b> cm now</span><span><b>−62</b> deepest</span><span class="o"><b>0.99</b> m/s down</span></div>
+        <svg viewBox="0 0 300 90" preserveAspectRatio="none" aria-hidden="true"><line x1="0" y1="14" x2="300" y2="14" class="zero"/><line x1="0" y1="80" x2="300" y2="80" class="deep"/>
+          <path id="qcd-line" d="M0 14 L10 14 C20 14 22 78 33 78 C44 78 46 15 56 15 C66 15 68 80 79 80 C90 80 92 15 102 15 C112 15 114 77 125 77 C136 77 138 15 148 15 C158 15 160 79 171 79 C182 79 184 15 194 15 C204 15 206 76 217 76 C228 76 230 15 240 15 C250 15 252 74 263 74 C274 74 276 15 286 15 L300 14"/><circle id="qcd-dot" r="4.5" cx="0" cy="14"/></svg>
+      </div>
+      <div class="qcd-notes">
+        <h4 class="ok">What went well</h4>
+        <p><i class="dot ok"></i><span><b>Lockout</b> – full range at the top of every rep</span></p>
+        <p><i class="dot ok"></i><span><b>Consistency</b> – every rep looks the same</span></p>
+        <h4 class="fix">Where you can improve</h4>
+        <p><i class="dot fix"></i><span><b>Depth</b> – about parallel, go a little deeper</span></p>
+        <p><i class="dot fix"></i><span><b>Lowering</b> – control it (about 2 s)</span></p>
+      </div>
+    </div></div></div>
+  </div>
 </div>
 
     </div>
@@ -2643,5 +2710,61 @@ if(isAdminMode()){
 }
 </script>
 
+<script>
+  // Quality Coach demo: when the card is fully on screen the score counts up, the details and the
+  // depth graph appear, then the screen scrolls down to the coach notes; it starts again every time.
+  (function () {
+    const card = document.getElementById('qcd-live'); if (!card) return;
+    const arc = document.getElementById('qcd-arc'), pct = document.getElementById('qcd-pct');
+    const line = document.getElementById('qcd-line'), dot = document.getElementById('qcd-dot');
+    const scr = card.querySelector('.qcd-screen'), sc = card.querySelector('.qcd-scroll');
+    const C = 314.16, target = 80, L = line.getTotalLength();
+    const steps = [...card.querySelectorAll('.qcd-tiles .t, .qcd-graph, .qcd-notes h4, .qcd-notes p')];
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let raf = 0, timers = [];
+    function reset() {
+      cancelAnimationFrame(raf); timers.forEach(clearTimeout); timers = [];
+      card.classList.remove('run'); card.classList.add('armed');
+      sc.style.transition = 'none'; sc.style.transform = 'none'; void sc.offsetHeight; sc.style.transition = '';
+      steps.forEach(s => s.style.transitionDelay = '0s');
+      arc.style.strokeDashoffset = C; pct.textContent = '0';
+      line.style.strokeDasharray = L; line.style.strokeDashoffset = L; dot.setAttribute('cx', 0); dot.setAttribute('cy', 14);
+    }
+    function finish() {
+      card.classList.remove('armed'); card.classList.add('run');
+      arc.style.strokeDashoffset = C * (1 - target / 100); pct.textContent = target;
+      line.style.strokeDashoffset = 0; const p = line.getPointAtLength(L); dot.setAttribute('cx', p.x); dot.setAttribute('cy', p.y);
+    }
+    function play() {
+      reset(); if (still) { finish(); return; }
+      const t0 = performance.now();
+      (function ring(t) {
+        const k = Math.min(1, (t - t0) / 1600), e = 1 - Math.pow(1 - k, 3);
+        arc.style.strokeDashoffset = C * (1 - e * target / 100); pct.textContent = Math.round(e * target);
+        if (k < 1) raf = requestAnimationFrame(ring); else details();
+      })(t0);
+    }
+    function details() {
+      card.classList.remove('armed'); card.classList.add('run');
+      steps.forEach((s, i) => s.style.transitionDelay = (i * 0.12) + 's');
+      timers.push(setTimeout(() => {
+        const t2 = performance.now();
+        (function g(t) {
+          const k = Math.min(1, (t - t2) / 2200), len = L * k, p = line.getPointAtLength(len);
+          line.style.strokeDashoffset = L - len; dot.setAttribute('cx', p.x); dot.setAttribute('cy', p.y);
+          if (k < 1) raf = requestAnimationFrame(g);
+          else timers.push(setTimeout(() => { const d = Math.max(0, sc.offsetHeight + 24 - scr.clientHeight); sc.style.transform = 'translateY(' + (-d) + 'px)'; }, 700));
+        })(t2);
+      }, 4 * 120 + 200));
+    }
+    reset();
+    if (!('IntersectionObserver' in window)) { finish(); return; }
+    let shown = false;
+    new IntersectionObserver(es => es.forEach(e => {
+      if (e.intersectionRatio >= 0.6 && !shown) { shown = true; play(); }
+      else if (e.intersectionRatio === 0) { shown = false; reset(); }
+    }), { threshold: [0, 0.6] }).observe(card);
+  })();
+</script>
 </body>
 </html>
